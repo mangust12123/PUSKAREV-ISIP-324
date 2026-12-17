@@ -1,24 +1,18 @@
-﻿using System.Text;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+﻿using System.Windows;
+using PCBuilder.Pages;
 
-namespace PR10
+namespace PCBuilder
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
+            using (var ctx = new AppDbContext()) DbInitializer.Initialize(ctx);
+            MainFrame.Navigate(new MainPage());
         }
+        private void Nav_Main(object s, RoutedEventArgs e) => MainFrame.Navigate(new MainPage());
+        private void Nav_Components(object s, RoutedEventArgs e) => MainFrame.Navigate(new ComponentsPage());
+        private void Nav_Saved(object s, RoutedEventArgs e) => MainFrame.Navigate(new SavedBuildsPage());
     }
 }

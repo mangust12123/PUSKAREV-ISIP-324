@@ -1,0 +1,16 @@
+<Window x:Class="PCBuilder.Pages.SaveDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сохранить сборку" Width="380" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner" Background="#17171C">
+	<StackPanel Margin="18">
+		<TextBlock Text="Название сборки" Foreground="#8A8A95" FontSize="12"/>
+		<TextBox x:Name="TxtName" Margin="0,4,0,12"/>
+		<TextBlock Text="Имя автора" Foreground="#8A8A95" FontSize="12"/>
+		<TextBox x:Name="TxtAuthor" Margin="0,4,0,16"/>
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+			<Button Content="Отмена" Click="Cancel" Background="#22222A"/>
+			<Button Content="Сохранить" Click="Ok"/>
+		</StackPanel>
+	</StackPanel>
+</Window>

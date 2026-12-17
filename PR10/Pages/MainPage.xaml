@@ -1,0 +1,14 @@
+<Page x:Class="PCBuilder.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#0E0E11">
+	<StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="620">
+		<TextBlock Text="Собери свой идеальный ПК" FontSize="34" FontWeight="Bold"
+                   Foreground="#C084FC" TextAlignment="Center"/>
+		<TextBlock TextWrapping="Wrap" TextAlignment="Center" Margin="0,16" FontSize="15"
+                   Foreground="#8A8A95"
+                   Text="Выбирайте комплектующие — система проверит совместимость сокета, форм-фактора, типа памяти и мощности блока питания. Сборку можно сохранить с названием и автором."/>
+		<Button Content="Перейти к выбору →" HorizontalAlignment="Center"
+                FontSize="16" Padding="22,12" Margin="0,10,0,0" Click="Go"/>
+	</StackPanel>
+</Page>
